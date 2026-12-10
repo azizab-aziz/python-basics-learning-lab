@@ -1,0 +1,24 @@
+sku = "MSE-001"
+quantity = 0
+reorder_level = 10
+
+print("Warehouse Management Learning Lab")
+print("Topic 04 - Conditionals")
+print("-" * 40)
+
+print(f"SKU: {sku}")
+print(f"Quantity: {quantity}")
+print(f"Reorder Level: {reorder_level}")
+print("-" * 40)
+
+if quantity == 0:
+    print("Status: Out of stock")
+elif quantity < reorder_level:
+    print("Status: Low stock")
+else:
+    print("Status: Available")
+
+if quantity !=0:
+    print("Picking: allowed")
+else:
+    print("Picking: not allowed")
