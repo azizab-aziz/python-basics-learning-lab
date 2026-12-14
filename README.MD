@@ -11,7 +11,7 @@ A step-by-step Python curriculum built folder by folder, from first script to a 
 | 01 | [Setup](01-setup/README.md) | Finished |
 | 02 | [Variables](02-Variables/README.md) | Finished |
 | 03 | [Input-&-output](03-Input-&-output/README.md) | Finished |
-| 04 | Conditionals | Planned |
+| 04 | [Conditionals ](04-Conditionals/README.md) | Finished |
 | 05 | Loops | Planned |
 | 06 | Lists | Planned |
 | 07 | Dictionaries | Planned |
