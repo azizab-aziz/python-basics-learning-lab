@@ -13,7 +13,7 @@ A step-by-step Python curriculum built folder by folder, from first script to a 
 | 03 | [Input-&-output](03-Input-&-output/README.md) | Finished |
 | 04 | [Conditionals ](04-Conditionals/README.md) | Finished |
 | 05 | [Loops ](05-Loops/README.md) | Finished |
-| 06 | [lists ](06-Lists/README.md) | Finished |
+| 06 | [Lists ](06-Lists/README.md) | Finished |
 | 07 | Dictionaries | Planned |
 | 08 | Functions | Planned |
 | 09 | Files | Planned |
