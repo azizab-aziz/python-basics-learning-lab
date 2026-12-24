@@ -26,3 +26,6 @@ for sku in skus:
 print("-" * 40)
 print("Is MON-001 in the list?", "MON-001" in skus)
 print("Is MON-001 in the list?", "PRT-001" in skus)
+
+
+
