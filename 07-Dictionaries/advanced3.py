@@ -53,4 +53,22 @@ def show_inventory():
 # Run it in the regular VS Code terminal (Play button ▷)
 show_inventory()
 
+show_inventory()
+
+while True:
+    sku = input("SKU to receive stock (or done): ").strip().upper()
+    if sku == "DONE":
+        break
+
+    if sku not in inventory:
+        console.print(f"[bold red]{sku} is not in the inventory.[/]")
+        continue
+
+    qty = int(input(f"Quantity to add for {inventory[sku]['name']}: "))
+    inventory[sku]["quantity"] += qty
+
+    console.print(f"\n[bold green]Updated {sku}![/]")
+    show_inventory()
+
+
 # %%
